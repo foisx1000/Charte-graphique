@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Charte graphique Fois 1000</title>
+<link rel="icon" href="logos/svg/logo-vert-fond-noir.svg">
+<link rel="stylesheet" href="fois1000.css">
+<style>
+  .page { max-width: 960px; margin: 0 auto; padding: 32px 16px 64px; }
+  .entete { display: flex; align-items: center; justify-content: space-between; gap: 16px; border-bottom: 1px solid var(--f1000-bordure); padding-bottom: 20px; margin-bottom: 32px; }
+  .grille { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; }
+  .pastille-couleur { width: 56px; height: 56px; box-sizing: border-box; border-radius: 50%; margin-bottom: 10px; }
+  .code { font-weight: 500; }
+  .note { font-size: 12px; color: var(--f1000-gris); margin: 4px 0 0; }
+  .exemple { margin: 24px 0 0; }
+  .logo-case { border-radius: var(--f1000-arrondi-carte); border: 1px solid var(--f1000-bordure); padding: 12px; display: flex; flex-direction: column; gap: 8px; }
+  .logo-case img { width: 100%; height: 120px; object-fit: contain; }
+  .logo-case span { font-size: 12px; color: var(--f1000-gris); word-break: break-all; }
+  .clair { background: #ffffff; }
+  .clair span { color: #555555; }
+  pre { background: var(--f1000-carte); border: 1px solid var(--f1000-bordure); border-radius: var(--f1000-arrondi); padding: 14px 16px; overflow-x: auto; font-size: 13px; color: var(--f1000-blanc); }
+</style>
+</head>
+<body>
+<main class="page">
+
+  <header class="entete">
+    <img class="f1000-logo" src="logos/svg/logo-vert-sans-marge.svg" alt="Fois 1000">
+    <small>Source officielle · <a href="https://github.com/foisx1000/Charte-graphique">mode d'emploi</a></small>
+  </header>
+
+  <h1>Charte graphique</h1>
+  <p>Logos, couleurs, polices et styles de toutes les pages web de Fois 1000.</p>
+
+  <h2>Couleurs</h2>
+  <div class="grille">
+    <div class="f1000-carte"><div class="pastille-couleur" style="background:#000000;border:1px solid #444444"></div><div class="code">#000000</div><p class="note">Fond</p></div>
+    <div class="f1000-carte"><div class="pastille-couleur" style="background:#ffffff"></div><div class="code">#ffffff</div><p class="note">Texte</p></div>
+    <div class="f1000-carte"><div class="pastille-couleur" style="background:#23b680"></div><div class="code">#23b680</div><p class="note">Boutons (texte noir)</p></div>
+    <div class="f1000-carte"><div class="pastille-couleur" style="background:#44f0e0"></div><div class="code">#44f0e0</div><p class="note">Sous-titres et liens</p></div>
+    <div class="f1000-carte"><div class="pastille-couleur" style="background:#afff1b"></div><div class="code">#afff1b</div><p class="note">Accents seulement, en petit</p></div>
+  </div>
+  <h3>Ajoutées pour les pages web</h3>
+  <div class="grille">
+    <div class="f1000-carte"><div class="pastille-couleur" style="background:#111111;border:1px solid #444444"></div><div class="code">#111111</div><p class="note">Fond des cartes</p></div>
+    <div class="f1000-carte"><div class="pastille-couleur" style="background:#262626"></div><div class="code">#262626</div><p class="note">Bordures</p></div>
+    <div class="f1000-carte"><div class="pastille-couleur" style="background:#a3a3a3"></div><div class="code">#a3a3a3</div><p class="note">Texte secondaire</p></div>
+    <div class="f1000-carte"><div class="pastille-couleur" style="background:#ff6b6b"></div><div class="code">#ff6b6b</div><p class="note">Erreurs</p></div>
+  </div>
+
+  <h2>Titres et texte</h2>
+  <div class="exemple">
+    <h1 style="margin:0">Titre de page</h1>
+    <p class="note">Titre · Cinzel Decorative, majuscules, 32 px (28 au téléphone), blanc</p>
+  </div>
+  <div class="exemple">
+    <h2 style="margin:0">Sous-titre de section</h2>
+    <p class="note">Sous-titre · Cinzel Decorative, casse normale, 22 px, turquoise</p>
+  </div>
+  <div class="exemple">
+    <h3 style="margin:0">Intertitre</h3>
+    <p class="note">Intertitre · Montserrat Regular, majuscules espacées, 13 px, gris</p>
+  </div>
+  <div class="exemple">
+    <p style="margin:0">Le texte courant est en Montserrat Regular. Il reste confortable à lire, à l'ordinateur comme au téléphone. <a href="#">Un lien ressemble à ceci.</a></p>
+    <p class="note">Texte · Montserrat Regular, 16 px, interligne 1,6, blanc · liens en turquoise</p>
+  </div>
+  <div class="exemple">
+    <small>Aujourd'hui à 6 h 02</small>
+    <p class="note">Petit texte · Montserrat Regular, 14 px, gris</p>
+  </div>
+  <div class="exemple">
+    <div class="f1000-texte-mince">Montserrat Thin</div>
+    <p class="note">Thin · seulement en grand (28 px et plus)</p>
+  </div>
+
+  <h2>Boutons, cartes et accents</h2>
+  <div class="exemple" style="display:flex;gap:12px;flex-wrap:wrap;align-items:center">
+    <button type="button">Bouton principal</button>
+    <button type="button" class="f1000-bouton-secondaire">Bouton secondaire</button>
+  </div>
+  <p class="note">Bouton principal · fond vert, texte noir · Bouton secondaire · contour gris, texte blanc</p>
+  <div class="grille exemple">
+    <div class="f1000-carte"><small>Dossiers Médias</small><div style="font-size:26px">42</div></div>
+    <div class="f1000-carte"><small>Créés</small><div style="font-size:26px">3 <span class="f1000-pastille">nouveau</span></div></div>
+    <div class="f1000-carte"><small>Erreurs</small><div style="font-size:26px" class="f1000-erreur">1</div></div>
+  </div>
+  <p class="note">Cartes · fond #111111, bordure #262626 · pastille lime : accent seulement, en petit</p>
+
+  <h2>Logos</h2>
+  <p>Toujours préférer le SVG. Les versions PNG sont dans <code>logos/png/</code>.</p>
+  <h3>Transparents</h3>
+  <div class="grille">
+    <div class="logo-case"><img src="logos/svg/logo-blanc.svg" alt=""><span>logo-blanc.svg</span></div>
+    <div class="logo-case"><img src="logos/svg/logo-vert.svg" alt=""><span>logo-vert.svg</span></div>
+    <div class="logo-case"><img src="logos/svg/logo-vert-sans-marge.svg" alt=""><span>logo-vert-sans-marge.svg</span></div>
+    <div class="logo-case"><img src="logos/svg/logo-vert-fluo.svg" alt=""><span>logo-vert-fluo.svg</span></div>
+    <div class="logo-case clair"><img src="logos/svg/logo-noir.svg" alt=""><span>logo-noir.svg</span></div>
+    <div class="logo-case"><img src="logos/svg/logo-vert-autre-version.svg" alt=""><span>logo-vert-autre-version.svg</span></div>
+    <div class="logo-case"><img src="logos/svg/logo-vert-autre-version-sans-marge.svg" alt=""><span>logo-vert-autre-version-sans-marge.svg</span></div>
+  </div>
+  <h3>Avec fond</h3>
+  <div class="grille">
+    <div class="logo-case"><img src="logos/svg/logo-blanc-fond-noir.svg" alt=""><span>logo-blanc-fond-noir.svg</span></div>
+    <div class="logo-case"><img src="logos/svg/logo-blanc-fond-vert.svg" alt=""><span>logo-blanc-fond-vert.svg</span></div>
+    <div class="logo-case"><img src="logos/svg/logo-blanc-fond-vert-fluo.svg" alt=""><span>logo-blanc-fond-vert-fluo.svg</span></div>
+    <div class="logo-case"><img src="logos/svg/logo-noir-fond-blanc.svg" alt=""><span>logo-noir-fond-blanc.svg</span></div>
+    <div class="logo-case"><img src="logos/svg/logo-noir-fond-vert.svg" alt=""><span>logo-noir-fond-vert.svg</span></div>
+    <div class="logo-case"><img src="logos/svg/logo-vert-fond-blanc.svg" alt=""><span>logo-vert-fond-blanc.svg</span></div>
+    <div class="logo-case"><img src="logos/svg/logo-vert-fond-noir.svg" alt=""><span>logo-vert-fond-noir.svg</span></div>
+    <div class="logo-case"><img src="logos/svg/logo-vert-fond-noir-2.svg" alt=""><span>logo-vert-fond-noir-2.svg</span></div>
+    <div class="logo-case"><img src="logos/svg/logo-vert-fluo-fond-blanc.svg" alt=""><span>logo-vert-fluo-fond-blanc.svg</span></div>
+  </div>
+
+  <h2>Utiliser la charte</h2>
+  <p>Ajouter cette ligne dans le <code>&lt;head&gt;</code> de la page :</p>
+  <pre>&lt;link rel="stylesheet" href="https://foisx1000.github.io/Charte-graphique/fois1000.css"&gt;</pre>
+  <p>Adresse d'un logo :</p>
+  <pre>https://foisx1000.github.io/Charte-graphique/logos/svg/logo-blanc.svg</pre>
+
+</main>
+</body>
+</html>

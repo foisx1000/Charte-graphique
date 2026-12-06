@@ -1,0 +1,195 @@
+/*
+  Charte graphique Fois 1000 : fichier de style partagé par toutes les pages web.
+
+  Pour l'utiliser, ajouter cette ligne dans le <head> de la page :
+  <link rel="stylesheet" href="https://foisx1000.github.io/Charte-graphique/fois1000.css">
+
+  Mode d'emploi complet : README.md (https://github.com/foisx1000/Charte-graphique)
+  Ne pas copier ce fichier dans un autre repo : toujours le lier, pour que les changements suivent partout.
+*/
+
+@import url('https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700&family=Montserrat:wght@100;400;500&display=swap');
+
+:root {
+  /* Couleurs officielles (guide de marque) */
+  --f1000-noir: #000000;        /* fond */
+  --f1000-blanc: #ffffff;       /* texte */
+  --f1000-vert: #23b680;        /* boutons */
+  --f1000-turquoise: #44f0e0;   /* sous-titres et liens */
+  --f1000-lime: #afff1b;        /* accents seulement, en petit */
+
+  /* Couleurs ajoutées pour l'interface (pas dans le guide de marque) */
+  --f1000-carte: #111111;       /* fond des cartes et des champs */
+  --f1000-bordure: #262626;     /* bordures, lignes de séparation */
+  --f1000-bordure-forte: #3a3a3a;
+  --f1000-gris: #a3a3a3;        /* texte secondaire : dates, notes, intertitres */
+  --f1000-erreur: #ff6b6b;      /* messages d'erreur */
+
+  /* Polices */
+  --f1000-police-titre: 'Cinzel Decorative', Georgia, serif;
+  --f1000-police-texte: 'Montserrat', Arial, sans-serif;
+
+  /* Tailles */
+  --f1000-taille-titre: 32px;
+  --f1000-taille-sous-titre: 22px;
+  --f1000-taille-intertitre: 13px;
+  --f1000-taille-texte: 16px;
+  --f1000-taille-petit: 14px;
+
+  /* Coins arrondis */
+  --f1000-arrondi: 8px;
+  --f1000-arrondi-carte: 12px;
+
+  color-scheme: dark;
+}
+
+/* Page */
+html { background: var(--f1000-noir); }
+body {
+  margin: 0;
+  background: var(--f1000-noir);
+  color: var(--f1000-blanc);
+  font-family: var(--f1000-police-texte);
+  font-weight: 400;
+  font-size: var(--f1000-taille-texte);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Titre : Cinzel Decorative, majuscules, blanc */
+h1 {
+  font-family: var(--f1000-police-titre);
+  font-weight: 400;
+  font-size: var(--f1000-taille-titre);
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+  line-height: 1.15;
+  color: var(--f1000-blanc);
+  margin: 0 0 0.5em;
+}
+
+/* Sous-titre : Cinzel Decorative, casse normale, turquoise */
+h2 {
+  font-family: var(--f1000-police-titre);
+  font-weight: 400;
+  font-size: var(--f1000-taille-sous-titre);
+  line-height: 1.3;
+  color: var(--f1000-turquoise);
+  margin: 1.5em 0 0.5em;
+}
+
+/* Intertitre : Montserrat, majuscules espacées, gris */
+h3 {
+  font-family: var(--f1000-police-texte);
+  font-weight: 400;
+  font-size: var(--f1000-taille-intertitre);
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  line-height: 1.4;
+  color: var(--f1000-gris);
+  margin: 1.5em 0 0.5em;
+}
+
+p { margin: 0 0 1em; }
+
+/* Petit texte : dates, notes */
+small, .f1000-petit {
+  font-size: var(--f1000-taille-petit);
+  color: var(--f1000-gris);
+}
+
+/* Montserrat Thin : seulement en grand (28 px et plus) */
+.f1000-texte-mince {
+  font-weight: 100;
+  font-size: 32px;
+  line-height: 1.2;
+}
+
+a {
+  color: var(--f1000-turquoise);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+a:hover { color: var(--f1000-blanc); }
+
+hr {
+  border: none;
+  border-top: 1px solid var(--f1000-bordure);
+  margin: 24px 0;
+}
+
+/* Bouton principal : fond vert, texte noir */
+button, .f1000-bouton {
+  display: inline-block;
+  font-family: var(--f1000-police-texte);
+  font-weight: 500;
+  font-size: var(--f1000-taille-texte);
+  line-height: 1.2;
+  background: var(--f1000-vert);
+  color: var(--f1000-noir);
+  border: 1px solid var(--f1000-vert);
+  border-radius: var(--f1000-arrondi);
+  padding: 12px 20px;
+  cursor: pointer;
+  text-decoration: none;
+}
+button:hover, .f1000-bouton:hover { filter: brightness(1.12); color: var(--f1000-noir); }
+button:disabled { opacity: 0.5; cursor: default; filter: none; }
+button:focus-visible, .f1000-bouton:focus-visible, a:focus-visible {
+  outline: 2px solid var(--f1000-turquoise);
+  outline-offset: 2px;
+}
+
+/* Bouton secondaire : contour seulement */
+.f1000-bouton-secondaire {
+  background: transparent;
+  color: var(--f1000-blanc);
+  border-color: var(--f1000-bordure-forte);
+}
+.f1000-bouton-secondaire:hover { color: var(--f1000-blanc); border-color: var(--f1000-gris); filter: none; }
+
+/* Champs de formulaire */
+input, select, textarea {
+  font-family: var(--f1000-police-texte);
+  font-size: var(--f1000-taille-texte);
+  color: var(--f1000-blanc);
+  background: var(--f1000-carte);
+  border: 1px solid var(--f1000-bordure-forte);
+  border-radius: var(--f1000-arrondi);
+  padding: 10px 12px;
+}
+input:focus, select:focus, textarea:focus {
+  outline: 2px solid var(--f1000-turquoise);
+  outline-offset: 1px;
+}
+
+/* Carte : un bloc d'information */
+.f1000-carte {
+  background: var(--f1000-carte);
+  border: 1px solid var(--f1000-bordure);
+  border-radius: var(--f1000-arrondi-carte);
+  padding: 16px 20px;
+}
+
+/* Accents lime : seulement en petit (pastille, chiffre clé, petit trait) */
+.f1000-pastille {
+  display: inline-block;
+  background: var(--f1000-lime);
+  color: var(--f1000-noir);
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 1.5;
+  border-radius: 999px;
+  padding: 2px 10px;
+}
+.f1000-accent { color: var(--f1000-lime); }
+
+.f1000-erreur { color: var(--f1000-erreur); }
+
+/* Logo : utiliser une version transparente (blanche ou verte) sur le fond noir */
+.f1000-logo { display: block; height: 56px; width: auto; }
+
+/* Téléphone */
+@media (max-width: 600px) {
+  :root { --f1000-taille-titre: 28px; }
+}
