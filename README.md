@@ -53,6 +53,31 @@ Les couleurs suivantes ne viennent pas du guide de marque. Elles ont été ajout
 - **Carte** (bloc d'information) : fond `#111111`, bordure `#262626`, coins arrondis de 12 px.
 - **Lime :** jamais en grand. Seulement une pastille, un chiffre important ou un petit trait.
 
+## Documents et diagrammes (fond blanc)
+
+Pour ce qui s'imprime ou se partage comme fichier (diagrammes techniques, PDF, etc.), la charte s'applique sur **fond blanc** :
+
+| Élément | Règle |
+|---|---|
+| Fond | Blanc `#ffffff` |
+| Titre principal | Cinzel Decorative, MAJUSCULES, noir `#000000` |
+| Titre de section (ex. « Legend ») | Cinzel Decorative, casse normale, noir |
+| Texte (étiquettes, notes, légende, bas de page) | Montserrat Regular, noir |
+| Texte secondaire (date, révision) | Montserrat Regular, gris foncé `#5c5c5c` (ajouté, hors guide de marque) |
+| Traits et bordures de marque (cadre de légende, filets) | Vert `#23b680` |
+| Logo | `logo-vert-sans-marge.svg` (ou `logo-noir.svg`) |
+
+À éviter sur fond blanc :
+- Du texte en vert `#23b680` : trop pâle sur blanc. Le garder pour les traits et les bordures.
+- Le turquoise `#44f0e0` et le lime `#afff1b` : illisibles sur blanc.
+- Montserrat Thin.
+
+Ne suivent pas la charte : les couleurs qui ont un sens technique (fils, polarités, alertes) et les dessins d'appareils ou de produits réels.
+
+**Toujours prévoir une police de secours**, au cas où les polices Google ne se chargent pas (sans Internet, ou quand le fichier est affiché comme une image) :
+- `Montserrat, Arial, Helvetica, sans-serif`
+- `Cinzel Decorative, Georgia, serif`
+
 ## Logos
 
 Les logos sont gardés **tels que fournis**. Leurs verts (`#44c690` et `#5cff6c`) sont un peu différents de ceux de la palette : c'est voulu, on ne les modifie pas.
@@ -129,7 +154,7 @@ Quand tu crées ou modifies une page web, une interface ou un visuel pour Fois 1
 
 1. Lie le fichier de style avec la ligne `<link>` ci-dessus. Ne recopie pas les couleurs, les polices ni les tailles dans le code de la page.
 2. Utilise les logos par leur adresse web (`https://foisx1000.github.io/Charte-graphique/logos/...`). Ne copie pas les fichiers de logo dans l'autre repo.
-3. Respecte les règles de ce README : fond noir, texte blanc, boutons verts à texte noir, sous-titres turquoise, lime seulement en petit, Cinzel Decorative pour les titres, Montserrat pour le texte.
+3. Respecte les règles de ce README : fond noir, texte blanc, boutons verts à texte noir, sous-titres turquoise, lime seulement en petit, Cinzel Decorative pour les titres, Montserrat pour le texte. Pour un document ou un diagramme sur fond blanc, suis la section « Documents et diagrammes (fond blanc) ».
 4. Si un besoin n'est pas couvert par la charte (une nouvelle couleur, un nouvel élément), propose-le d'abord et ajoute-le ici, dans ce repo, plutôt que dans le projet.
 
 ---
