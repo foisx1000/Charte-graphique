@@ -189,6 +189,59 @@ input:focus, select:focus, textarea:focus {
 /* Logo : utiliser une version transparente (blanche ou verte) sur le fond noir */
 .f1000-logo { display: block; height: 56px; width: auto; }
 
+/* Écran de chargement : logo qui respire, mot « Chargement » et petit trait lime qui va et vient.
+   Prend toute la hauteur de la fenêtre. Mode d'emploi : README, section « Écran de chargement ». */
+.f1000-chargement {
+  box-sizing: border-box;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+  padding: 24px;
+  text-align: center;
+  background: var(--f1000-noir);
+}
+.f1000-chargement[hidden] { display: none; }
+.f1000-chargement img {
+  height: 96px;
+  width: auto;
+  animation: f1000-respire 2.4s ease-in-out infinite;
+}
+.f1000-chargement-mot {
+  font-family: var(--f1000-police-titre);
+  font-size: var(--f1000-taille-sous-titre);
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  color: var(--f1000-blanc);
+}
+.f1000-chargement-trait {
+  position: relative;
+  width: 160px;
+  height: 2px;
+  overflow: hidden;
+  border-radius: 2px;
+  background: var(--f1000-bordure);
+}
+.f1000-chargement-trait::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 40%;
+  height: 100%;
+  border-radius: 2px;
+  background: var(--f1000-lime);
+  animation: f1000-va-et-vient 1.4s ease-in-out infinite alternate;
+}
+@keyframes f1000-respire { 0%, 100% { opacity: 1; } 50% { opacity: 0.55; } }
+@keyframes f1000-va-et-vient { from { transform: translateX(0); } to { transform: translateX(150%); } }
+@media (prefers-reduced-motion: reduce) {
+  .f1000-chargement img { animation: none; }
+  .f1000-chargement-trait::after { animation-duration: 3s; }
+}
+
 /* Téléphone */
 @media (max-width: 600px) {
   :root { --f1000-taille-titre: 28px; }

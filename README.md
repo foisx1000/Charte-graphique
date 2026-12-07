@@ -52,6 +52,7 @@ Les couleurs suivantes ne viennent pas du guide de marque. Elles ont été ajout
 - **Bouton secondaire :** fond transparent, contour gris, texte blanc.
 - **Carte** (bloc d'information) : fond `#111111`, bordure `#262626`, coins arrondis de 12 px.
 - **Lime :** jamais en grand. Seulement une pastille, un chiffre important ou un petit trait.
+- **Écran de chargement :** fond noir, logo vert qui « respire » doucement, mot « Chargement » en Cinzel Decorative, petit trait lime qui va et vient. Voir la section « Écran de chargement » plus bas.
 
 ## Documents et diagrammes (fond blanc)
 
@@ -135,12 +136,27 @@ La page prend alors automatiquement le fond noir, les polices, les titres, les b
 | `f1000-texte-mince` | Montserrat Thin en grand |
 | `f1000-erreur` | Texte d'erreur en rouge |
 | `f1000-logo` | Logo à la bonne taille dans un en-tête |
+| `f1000-chargement` | Écran de chargement (voir plus bas) |
 
 Exemple d'en-tête avec le logo :
 
 ```html
 <img class="f1000-logo" src="https://foisx1000.github.io/Charte-graphique/logos/svg/logo-vert-sans-marge.svg" alt="Fois 1000">
 ```
+
+### Écran de chargement
+
+À montrer pendant qu'une page attend ses données. Il prend toute la hauteur de la fenêtre ; on le cache avec l'attribut `hidden` quand les données sont arrivées.
+
+```html
+<div class="f1000-chargement">
+  <img src="https://foisx1000.github.io/Charte-graphique/logos/svg/logo-vert-sans-marge.svg" alt="Fois 1000">
+  <div class="f1000-chargement-mot">Chargement</div>
+  <div class="f1000-chargement-trait"></div>
+</div>
+```
+
+On peut ajouter un petit texte dessous (classe `f1000-petit`), par exemple pour dire ce qui se charge.
 
 Les couleurs, polices et tailles existent aussi sous forme de variables (`var(--f1000-vert)`, `var(--f1000-police-titre)`, etc.). Elles sont listées en haut de `fois1000.css`.
 
